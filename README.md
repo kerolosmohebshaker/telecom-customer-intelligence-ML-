@@ -84,7 +84,7 @@ Technical findings are turned into recommendations for **retention, pricing/bill
 | `usage_behavior.csv` | 2,000 × 13 | Parts 5, 7 | Behavioural usage features (data, streaming, gaming, roaming, calls…) |
 | `service_transactions.csv` | 12,993 × 2 | Part 6 | `transaction_id`, `service` (→ 4,500 baskets × 13 services) |
 
-> ⚠️ The datasets are **required to reproduce the analysis**, but they are **not included** in this repository (`data/*.csv` is git-ignored) because redistribution permission has not been confirmed. Place the three CSVs in `data/` before running.
+> 📂 The three CSV files are **required to reproduce the analysis** and are included in the `data/` folder so anyone can run the notebook immediately. They belong to a simulated (fictional) telecom case study and are shared here for educational use.
 
 ---
 
@@ -194,9 +194,9 @@ Adding `Cluster` to Logistic Regression moved F1 from **0.6429 → 0.6432** — 
 ## 📁 Repository Layout
 
 ```
-telecom-customer-intelligence/
+telecom-customer-intelligence-ML-/
 ├── Telecom_Customer_Intelligence.ipynb
-├── data/                  # place the 3 CSV files here (git-ignored)
+├── data/                  # customers.csv, usage_behavior.csv, service_transactions.csv
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -205,15 +205,18 @@ telecom-customer-intelligence/
 ## ▶️ How to Run
 
 ```bash
-git clone https://github.com/<kerolosmohebshaker>/telecom-customer-intelligence.git
-cd telecom-customer-intelligence
+git clone https://github.com/kerolosmohebshaker/telecom-customer-intelligence-ML-.git
+cd telecom-customer-intelligence-ML-
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-# copy customers.csv, usage_behavior.csv, service_transactions.csv into data/
 jupyter notebook Telecom_Customer_Intelligence.ipynb
 ```
 
 > The notebook looks for data in `data/`, next to the notebook, or in `/kaggle/input`. `random_state=42` is used for reproducibility.
+
+## 👤 Author
+
+**[kerolosmohebshaker](https://github.com/kerolosmohebshaker)** — feel free to open an issue or reach out on GitHub.
 
 ## 📄 License
 Add a license of your choice (e.g. MIT) before publishing. Dataset rights remain with their original owner.
